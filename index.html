@@ -30,10 +30,16 @@
     <link rel="stylesheet" href="css/slicknav.min.css" type="text/css" />
     <link rel="stylesheet" href="css/style.css" type="text/css" />
 
-    <!-- CSS ESPECÍFICO PARA AJUSTAR A NOVA LOGO NO HEADER -->
+    <!-- CSS ESPECÍFICO PARA O HEADER OFF-WHITE E AJUSTES DA LOGO -->
     <style>
+      /* Fundo do Header Off-White (mesma cor do fundo da logo) */
+      .header {
+        background: #ebeae9 !important; /* Cor exata do fundo da imagem da logo */
+        box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+        border-bottom: 1px solid #e5e4e2;
+      }
+
       .header__logo {
-        /* Ajusta o preenchimento para acomodar a logo maior */
         padding: 10px 0;
         display: flex;
         align-items: center;
@@ -45,16 +51,68 @@
       }
 
       .header__logo img {
-        /* Aumenta a altura para a nova logo com o texto embaixo */
         max-height: 65px;
         width: auto;
         object-fit: contain;
+        /* Removemos a sombra e a borda para a logo fundir perfeitamente com o fundo */
+        border-radius: 0;
+        box-shadow: none;
       }
 
-      /* Ajuste para telas menores (tablets e celulares) */
+      /* Links do Menu em Cinza Escuro */
+      .header__menu ul li a {
+        color: #444444 !important;
+        font-weight: 600;
+      }
+
+      .header__menu ul li a:hover,
+      .header__menu ul li.active a {
+        color: #111111 !important;
+      }
+
+      .header__menu ul li a:after {
+        background: #444444 !important;
+      }
+
+      /* Ícones Sociais em Cinza */
+      .header__right__social a {
+        color: #444444 !important;
+      }
+
+      .header__right__social a:hover {
+        color: #111111 !important;
+      }
+
+      /* Menu Mobile (Hambúrguer) - Ajustes de cor */
+      .slicknav_btn {
+        background-color: #e5e4e2 !important;
+      }
+      
+      .slicknav_btn .slicknav_icon-bar {
+        background-color: #444444 !important;
+      }
+
+      .slicknav_nav {
+        background: #f0efed !important;
+        border: 1px solid #e5e4e2;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      }
+
+      .slicknav_nav a {
+        color: #444444 !important;
+        border-bottom: 1px solid #e5e4e2;
+        font-weight: 600;
+      }
+
+      .slicknav_nav a:hover {
+        background: #e5e4e2 !important;
+        color: #111111 !important;
+      }
+
+      /* Responsividade da Logo no Mobile */
       @media (max-width: 991px) {
         .header__logo img {
-          max-height: 45px; /* Diminui para não empurrar o menu no mobile */
+          max-height: 45px;
         }
         .header__logo {
           padding: 15px 0;
@@ -79,7 +137,7 @@
           <div class="col-lg-2 col-md-2">
             <div class="header__logo">
               <a href="./index.html">
-                <!-- LOGO ALTERADA PARA "logo.png" -->
+                <!-- LOGO MANTIDA -->
                 <img src="img/Logo.jpeg" alt="FL Produções - DJ Fernando Logo" />
               </a>
             </div>
@@ -90,7 +148,6 @@
                 <ul>
                   <li class="active"><a href="./index.html">Início</a></li>
                   <li><a href="./service.html">Serviços</a></li>
-
                   <li><a href="./videos.html">Vídeos</a></li>
                   <li><a href="./contact.html">Contato</a></li>
                 </ul>
@@ -161,7 +218,7 @@
               <div class="event__item">
                 <div
                   class="event__item__pic set-bg"
-                  data-setbg="./img/services/estrutura.jpg"
+                  data-setbg="./img/services/Estrutura/1.jpg"
                 ></div>
                 <div class="event__item__text">
                   <h4>Estrutura</h4>
@@ -173,7 +230,7 @@
               <div class="event__item">
                 <div
                   class="event__item__pic set-bg"
-                  data-setbg="./img/services/iluminacao_2.jpg"
+                  data-setbg="./img/services/Iluminação/1.jpg"
                 ></div>
                 <div class="event__item__text">
                   <h4>Iliminação Decorativa</h4>
@@ -185,7 +242,7 @@
               <div class="event__item">
                 <div
                   class="event__item__pic set-bg"
-                  data-setbg="./img/services/Piso_led.jpg"
+                  data-setbg="./img/services/Piso_Paris/1.jpg"
                 ></div>
                 <div class="event__item__text">
                   <h4>Piso París</h4>
@@ -197,7 +254,7 @@
               <div class="event__item">
                 <div
                   class="event__item__pic set-bg"
-                  data-setbg="./img/services/palco.png"
+                  data-setbg="./img/services/Palco/1.png"
                 ></div>
                 <div class="event__item__text">
                   <h4>Palco</h4>
@@ -209,7 +266,7 @@
               <div class="event__item">
                 <div
                   class="event__item__pic set-bg"
-                  data-setbg="./img/services/Painel_led.jpg"
+                  data-setbg="./img/services/Painel de Led/1.jpg"
                 ></div>
                 <div class="event__item__text">
                   <h4>Painel de Led</h4>
@@ -247,7 +304,6 @@
               </p>
               <a
                 href="https://wa.me/5522999037776?text=Olá,%20DJ%20Fernando%20Lopes!%20Gostaria%20de%20solicitar%20um%20orçamento%20para%20o%20seu%20serviço%20de%20DJ.
-
 "
                 class="primary-btn"
                 >VAMOS CONVERSAR?</a
