@@ -29,6 +29,38 @@
     <link rel="stylesheet" href="css/owl.carousel.min.css" type="text/css" />
     <link rel="stylesheet" href="css/slicknav.min.css" type="text/css" />
     <link rel="stylesheet" href="css/style.css" type="text/css" />
+
+    <!-- CSS ESPECÍFICO PARA AJUSTAR A NOVA LOGO NO HEADER -->
+    <style>
+      .header__logo {
+        /* Ajusta o preenchimento para acomodar a logo maior */
+        padding: 10px 0;
+        display: flex;
+        align-items: center;
+      }
+
+      .header__logo a {
+        display: flex;
+        align-items: center;
+      }
+
+      .header__logo img {
+        /* Aumenta a altura para a nova logo com o texto embaixo */
+        max-height: 65px;
+        width: auto;
+        object-fit: contain;
+      }
+
+      /* Ajuste para telas menores (tablets e celulares) */
+      @media (max-width: 991px) {
+        .header__logo img {
+          max-height: 45px; /* Diminui para não empurrar o menu no mobile */
+        }
+        .header__logo {
+          padding: 15px 0;
+        }
+      }
+    </style>
   </head>
   <body>
     <!-- Page Preloder -->
@@ -47,7 +79,8 @@
           <div class="col-lg-2 col-md-2">
             <div class="header__logo">
               <a href="./index.html">
-                <img src="img/logo1.png" alt="DJ Fernando Logo" />
+                <!-- LOGO ALTERADA PARA "logo.png" -->
+                <img src="img/Logo.jpeg" alt="FL Produções - DJ Fernando Logo" />
               </a>
             </div>
           </div>
