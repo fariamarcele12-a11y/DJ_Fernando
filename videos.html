@@ -33,7 +33,6 @@
 
     <!-- Estilos corretivos para manter a fidelidade visual -->
     <style>
-      /* Correção do breadcrumb - não sobrepor o header */
       .breadcrumb-option {
         padding-top: 100px;
       }
@@ -90,7 +89,6 @@
         margin-bottom: 10px;
       }
 
-      /* Correção dos botões de play */
       .play-btn {
         transition: transform 0.3s ease;
       }
@@ -131,6 +129,55 @@
       .videos__slider .col-lg-3 {
         max-width: 100%;
       }
+      .header {
+        background: #ebeae9 !important; /* Cor exata do fundo da imagem da logo */
+        box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+        border-bottom: 1px solid #e5e4e2;
+      }
+
+      .header__logo {
+        padding: 10px 0;
+        display: flex;
+        align-items: center;
+      }
+
+      .header__logo a {
+        display: flex;
+        align-items: center;
+      }
+
+      .header__logo img {
+        max-height: 65px;
+        width: auto;
+        object-fit: contain;
+        /* Removemos a sombra e a borda para a logo fundir perfeitamente com o fundo */
+        border-radius: 0;
+        box-shadow: none;
+      }
+
+      /* Links do Menu em Cinza Escuro */
+      .header__menu ul li a {
+        color: #444444 !important;
+        font-weight: 600;
+      }
+
+      .header__menu ul li a:hover,
+      .header__menu ul li.active a {
+        color: #111111 !important;
+      }
+
+      .header__menu ul li a:after {
+        background: #444444 !important;
+      }
+
+      /* Ícones Sociais em Cinza */
+      .header__right__social a {
+        color: #444444 !important;
+      }
+
+      .header__right__social a:hover {
+        color: #111111 !important;
+      }
     </style>
   </head>
 
@@ -147,7 +194,11 @@
           <div class="col-lg-2 col-md-2">
             <div class="header__logo">
               <a href="./index.html">
-                <img src="img/logo1.png" alt="DJ Fernando Logo" />
+                <!-- LOGO MANTIDA -->
+                <img
+                  src="img/Logo.jpeg"
+                  alt="FL Produções - DJ Fernando Logo"
+                />
               </a>
             </div>
           </div>
@@ -163,7 +214,8 @@
               </nav>
               <div class="header__right__social">
                 <a
-                  href="https://wa.me/5522999037776?text=Olá,%20DJ%20Fernando%20Lopes!%20Gostaria%20de%20solicitar%20um%20orçamento%20para%20o%20seu%20serviço%20de%20DJ."
+                  href="https://wa.me/5522999037776?text=Olá,%20DJ%20Fernando%20Lopes!%20Gostaria%20de%20solicitar%20um%20orçamento%20para%20o%20seu%20serviço%20de%20DJ.
+"
                   ><i class="fa fa-whatsapp"></i
                 ></a>
                 <a href="https://www.instagram.com/djfernandolopes_oficial/"
